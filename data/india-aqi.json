@@ -1,0 +1,47 @@
+{
+  "note": "CPCB National AQI breakpoints: [AQI top, PM2.5 top, PM10 top, band, health note]. PM in µg/m³, 24-hour averages.",
+  "bands": [
+    [
+      50,
+      30,
+      50,
+      "Good",
+      "Minimal impact."
+    ],
+    [
+      100,
+      60,
+      100,
+      "Satisfactory",
+      "Minor breathing discomfort for sensitive people."
+    ],
+    [
+      200,
+      90,
+      250,
+      "Moderate",
+      "Breathing discomfort for people with asthma, lung or heart disease, children and older adults."
+    ],
+    [
+      300,
+      120,
+      350,
+      "Poor",
+      "Breathing discomfort for most people on long exposure."
+    ],
+    [
+      400,
+      250,
+      430,
+      "Very Poor",
+      "Respiratory illness on long exposure."
+    ],
+    [
+      500,
+      380,
+      510,
+      "Severe",
+      "Affects healthy people; serious impact on those with existing disease."
+    ]
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "verdicts": [
+    [
+      "Not today",
+      "The air is clean."
+    ],
+    [
+      "Not urgent",
+      "It helps most in a bedroom if someone has asthma or allergies, or is a small child or elderly."
+    ],
+    [
+      "Yes",
+      "In the bedroom at night, with the door shut."
+    ],
+    [
+      "Yes",
+      "Run one in the bedroom with the door shut, all day if you can."
+    ],
+    [
+      "Yes",
+      "In every room you spend hours in. Wear an N95 outside."
+    ],
+    [
+      "Yes",
+      "In the rooms you use, doors shut. N95 outside, no outdoor exercise."
+    ]
+  ],
+  "visibility": [
+    "A rough rule for dry, fine particles (Koschmieder): <b>visual range ≈ 3.912 ÷ extinction</b>, with <b>extinction ≈ 0.013 + 0.005 × PM2.5</b> per km.",
+    "3.912 is where a dark building's contrast against the sky drops to 2%, the eye's limit. Humid air and fog cut the view further."
+  ],
+  "cigNote": "Berkeley Earth's rule of thumb: a day of air at 22 µg/m³ of PM2.5 does about the harm of one cigarette. A way to picture it, not a medical measurement."
+}

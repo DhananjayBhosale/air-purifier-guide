@@ -1,0 +1,13 @@
+{
+  "name": "air-purifier-guide",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The maths behind dhananjaytech.com's Air Purifier Guide: India AQI, how far you can see, which purifier a room needs, and its 5-year cost.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test",
+    "try": "node examples/try.mjs"
+  }
+}

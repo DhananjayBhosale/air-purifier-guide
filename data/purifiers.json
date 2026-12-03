@@ -1,0 +1,906 @@
+[
+  {
+    "id": "mijia-4-compact",
+    "name": "Xiaomi Mijia Smart Air Purifier 4 Compact",
+    "band": "8k",
+    "pick": true,
+    "price": 6990,
+    "cadr": 230,
+    "cadrSleep": null,
+    "hchoCadr": null,
+    "dbSleep": 20,
+    "dbSleepKind": "claimed",
+    "dbSleepMeasured": 41,
+    "wMax": 27,
+    "wMid": 9,
+    "wSleep": 3,
+    "filterPrice": 1999,
+    "filterHours": 4380,
+    "carbonInside": true,
+    "filterNote": "Xiaomi says 6 to 12 months. HEPA and carbon are one cartridge (AFEP7TFM01).",
+    "estimated": [
+      "filterHours"
+    ],
+    "specs": {
+      "Price": "₹6,990",
+      "Clean air (CADR)": "230 m³/h (216 measured (BreatheSafeAir))",
+      "Sleep-speed clean air": "Not published",
+      "Air changes in a 12 × 14 ft bedroom": "4.8 an hour",
+      "Brand's coverage claim": "172–290 sq ft (Xiaomi: \"400+ sq ft\" at 2 air changes)",
+      "Main filter": "3-in-1 HEPA, 99.97% at 0.3 µm (grade not stated)",
+      "Carbon, for gases": "Activated carbon layer in the same cartridge",
+      "Formaldehyde": "No figure published",
+      "Sensor and display": "PM sensor for Auto mode; colour ring, no PM2.5 number (the app shows Good/Poor)",
+      "App and voice": "Xiaomi Home app, Alexa, Google; schedules, child lock",
+      "Noise": "20 dB sleep (claimed); 41 dB sleep and 60 dB full speed measured (AirPurifierFirst)",
+      "Power": "27 W at full speed (24–25 W measured; 9 W at half speed, 2–3 W on sleep)",
+      "New filter": "₹1,999 · 6 to 12 months. Xiaomi says 6 to 12 months. HEPA and carbon are one cartridge (AFEP7TFM01).",
+      "Filter life used for the cost": "4,380 hours (est.); the carbon layer is in the same filter",
+      "Warranty": "1 year",
+      "Size and weight": "220 × 220 × 355 mm, 2.2 kg"
+    },
+    "sources": [
+      {
+        "text": "Xiaomi India, specs (CADR 230, 27 W, 20 dB, size)",
+        "url": "https://www.mi.com/in/product/mijia-smart-air-purifier-4-compact/specs/"
+      },
+      {
+        "text": "Xiaomi India, filter (₹1,999, 6–12 months)",
+        "url": "https://www.mi.com/in/product/mijia-smart-air-purifier-4-compact-filter/"
+      },
+      {
+        "text": "BreatheSafeAir test (216 m³/h; 2, 9 and 25 W)",
+        "url": "https://breathesafeair.com/xiaomi-smart-air-purifier-4-compact-review/"
+      },
+      {
+        "text": "AirPurifierFirst test (41.3 and 60.4 dBA)",
+        "url": "https://www.airpurifierfirst.com/review/xiaomi-smart-air-purifier-4-compact/"
+      },
+      {
+        "text": "Amazon listing (₹6,990)",
+        "url": "https://www.amazon.in/dp/B0HCZ1W1SN"
+      }
+    ]
+  },
+  {
+    "id": "qubo-q200",
+    "name": "Qubo Q200",
+    "band": "8k",
+    "unavailable": "Out of stock at Qubo's store and on Amazon when checked",
+    "price": 6990,
+    "cadr": 150,
+    "cadrSleep": null,
+    "hchoCadr": null,
+    "dbSleep": null,
+    "dbSleepKind": "claimed",
+    "wMax": 35,
+    "wMid": 14,
+    "wSleep": 4,
+    "filterPrice": 1590,
+    "filterHours": 9000,
+    "carbonInside": true,
+    "filterNote": "Qubo's page says up to 9,000 hours; its manual says replace every 6 to 12 months.",
+    "estimated": [
+      "wMid",
+      "wSleep"
+    ],
+    "specs": {
+      "Price": "₹6,990",
+      "Clean air (CADR)": "150 m³/h",
+      "Sleep-speed clean air": "Not published",
+      "Air changes in a 12 × 14 ft bedroom": "3.2 an hour",
+      "Brand's coverage claim": "200 sq ft",
+      "Main filter": "True HEPA H13",
+      "Carbon, for gases": "Activated carbon in the same cartridge",
+      "Formaldehyde": "No figure published",
+      "Sensor and display": "Live PM2.5 in the app",
+      "App and voice": "Qubo app, Alexa, Google",
+      "Noise": "51 dB at full speed (claimed); sleep speed not published",
+      "Power": "35 W at full speed",
+      "New filter": "₹1,590 · up to 9,000 hours on the product page; every 6 to 12 months in the manual. Qubo's page says up to 9,000 hours; its manual says replace every 6 to 12 months.",
+      "Filter life used for the cost": "9,000 hours; the carbon layer is in the same filter",
+      "Warranty": "1 year",
+      "Size and weight": "205 × 205 × 313 mm, 2.4 kg"
+    },
+    "sources": [
+      {
+        "text": "Qubo, product page (CADR 150, 35 W, 51 dB, ₹6,990)",
+        "url": "https://www.quboworld.com/products/q200-smart-air-purifier"
+      },
+      {
+        "text": "Qubo, Q200 support and user guide (size, 6–12 months)",
+        "url": "https://www.quboworld.com/pages/support-smart-air-purifier-q200"
+      },
+      {
+        "text": "Qubo, filter HPH01 (₹1,590)",
+        "url": "https://www.quboworld.com/products/q200-filter-hph01"
+      },
+      {
+        "text": "Amazon listing (unavailable)",
+        "url": "https://www.amazon.in/dp/B0CMH94KPM"
+      }
+    ]
+  },
+  {
+    "id": "honeywell-v1",
+    "name": "Honeywell Air Touch V1",
+    "band": "8k",
+    "price": 5149,
+    "cadr": 152,
+    "cadrSleep": null,
+    "hchoCadr": null,
+    "dbSleep": 29,
+    "dbSleepKind": "claimed",
+    "wMax": 12,
+    "wMid": 6,
+    "wSleep": 3,
+    "filterPrice": 2299,
+    "filterHours": 4380,
+    "carbonInside": true,
+    "filterNote": "Honeywell says up to 9,000 hours or 1 year; at 12 hours a day the year comes first. The filter (HC000115) was ₹2,299 on Amazon with only 2 left when checked, and sold out at Honeywell's own store.",
+    "estimated": [
+      "wMid",
+      "wSleep",
+      "filterHours"
+    ],
+    "specs": {
+      "Price": "₹5,149",
+      "Clean air (CADR)": "152 m³/h (Honeywell's figure; no independent test found)",
+      "Sleep-speed clean air": "Not published",
+      "Air changes in a 12 × 14 ft bedroom": "3.2 an hour",
+      "Brand's coverage claim": "235 sq ft (Honeywell: 22 m² at 2 air changes)",
+      "Main filter": "H13 HEPA, in a compound filter",
+      "Carbon, for gases": "Activated carbon on the other side of the same compound filter",
+      "Formaldehyde": "No figure published",
+      "Sensor and display": "None: three manual speeds, no Auto mode, no air-quality light",
+      "App and voice": "No app, no remote",
+      "Noise": "29 dB low, 51 dB high (both claimed; no independent test found)",
+      "Power": "12 W at full speed (rated, in the manual)",
+      "New filter": "₹2,299 · up to 9,000 hours or 1 year. Honeywell says up to 9,000 hours or 1 year; at 12 hours a day the year comes first. The filter (HC000115) was ₹2,299 on Amazon with only 2 left when checked, and sold out at Honeywell's own store.",
+      "Filter life used for the cost": "4,380 hours (est.); the carbon layer is in the same filter",
+      "Warranty": "2 years",
+      "Size and weight": "216 × 216 × 322 mm, 1.5 kg"
+    },
+    "sources": [
+      {
+        "text": "Honeywell India, product page (CADR 152, 235 sq ft, 29 dB, 12 W, 9,000 hours or 1 year, 2 years; links the Amazon listing)",
+        "url": "https://honeywellconnection.com/products/air-touch-v1"
+      },
+      {
+        "text": "Honeywell manual, linked from the product page (12 W, 152 m³/h, 51 and 29 dB, 1.5 kg, 216 × 216 × 322 mm, buttons: power, speed, filter only)",
+        "url": "https://drive.google.com/file/d/1gS5GGtINDve9K_lSGNh19wNQRUpzimDC/view"
+      },
+      {
+        "text": "Amazon listing (₹5,149)",
+        "url": "https://www.amazon.in/dp/B0DB65HXZP"
+      },
+      {
+        "text": "Amazon, filter HC000115 (₹2,299, 9,000 hours or 1 year, 2 left)",
+        "url": "https://www.amazon.in/dp/B0DRL5GK82"
+      }
+    ]
+  },
+  {
+    "id": "eureka-forbes-150",
+    "name": "Eureka Forbes Air Purifier 150 (Surround 360°)",
+    "band": "8k",
+    "price": 4999,
+    "cadr": 150,
+    "cadrSleep": null,
+    "hchoCadr": null,
+    "dbSleep": null,
+    "dbSleepKind": "claimed",
+    "wMax": 25,
+    "wMid": 12,
+    "wSleep": 5,
+    "filterPrice": 999,
+    "filterHours": 8760,
+    "carbonInside": true,
+    "filterNote": "₹999 at Eureka Forbes' store (MRP ₹1,645); Amazon did not list it when checked. Eureka Forbes gives up to 2 years and no hours, and the carbon is in the same filter, so in a north Indian winter expect to replace it every year.",
+    "estimated": [
+      "wMax",
+      "wMid",
+      "wSleep",
+      "filterHours"
+    ],
+    "specs": {
+      "Price": "₹4,999",
+      "Clean air (CADR)": "150 m³/h (Eureka Forbes: to AHAM's method for fine dust; no independent test found)",
+      "Sleep-speed clean air": "Not published",
+      "Air changes in a 12 × 14 ft bedroom": "3.2 an hour",
+      "Brand's coverage claim": "200 sq ft",
+      "Main filter": "True HEPA H13",
+      "Carbon, for gases": "Activated carbon in the same integrated filter",
+      "Formaldehyde": "No figure published",
+      "Sensor and display": "None: three manual speeds and a timer; filter-change light",
+      "App and voice": "No app, no remote",
+      "Noise": "Under 55 dB at full speed (claimed); low speed not published",
+      "Power": "25 W at full speed (est.) (Croma's listing; Eureka Forbes publishes no watts)",
+      "New filter": "₹999 · up to 2 years (Eureka Forbes). ₹999 at Eureka Forbes' store (MRP ₹1,645); Amazon did not list it when checked. Eureka Forbes gives up to 2 years and no hours, and the carbon is in the same filter, so in a north Indian winter expect to replace it every year.",
+      "Filter life used for the cost": "8,760 hours (est.); the carbon layer is in the same filter",
+      "Warranty": "2 years (Eureka Forbes' store; Croma lists 1 year)",
+      "Size and weight": "190 × 190 × 310 mm, 1.5 kg"
+    },
+    "sources": [
+      {
+        "text": "Eureka Forbes, product page (CADR 150 to AHAM, 200 sq ft, under 55 dB, H13, 3 speeds, size, 2 years, ₹4,999)",
+        "url": "https://www.eurekaforbes.com/dp/GAPDF150K10000/eureka-forbes-150-surround-360-air-purifier-true-hepa-h13-filter-covers-up-to-200-sq-ft-timer-settings-2-year-filter-life"
+      },
+      {
+        "text": "Eureka Forbes, filter for the 150 (₹999)",
+        "url": "https://www.eurekaforbes.com/dp/GAPMF150K10789/integrated-filter-for-eureka-forbes-air-purifier-150"
+      },
+      {
+        "text": "Croma listing (25 W, 55 dB, 1-year warranty listed)",
+        "url": "https://www.croma.com/eureka-forbes-ap-150-air-purifier-with-surround-360-degree-air-intake-technology-3-stage-filtration-white-/p/302971"
+      },
+      {
+        "text": "Amazon listing (₹4,999, 1.5 kg)",
+        "url": "https://www.amazon.in/dp/B0CMJ6X9BV"
+      }
+    ]
+  },
+  {
+    "id": "eureka-forbes-270",
+    "name": "Eureka Forbes Air Purifier 270 (Surround 360°)",
+    "band": "8k",
+    "price": 7499,
+    "cadr": 270,
+    "cadrSleep": null,
+    "hchoCadr": null,
+    "dbSleep": null,
+    "dbSleepKind": "claimed",
+    "wMax": 36,
+    "wMid": 15,
+    "wSleep": 5,
+    "filterPrice": 1299,
+    "filterHours": 8760,
+    "carbonInside": true,
+    "filterNote": "₹1,299 at Eureka Forbes' store (MRP ₹2,119; the same filter fits the 230); Amazon did not list it when checked. Eureka Forbes gives 1.5 to 2 years and no hours; the carbon is in the same filter, so in a north Indian winter expect to replace it every year.",
+    "estimated": [
+      "cadr",
+      "dbMax",
+      "wMax",
+      "wMid",
+      "wSleep",
+      "filterHours"
+    ],
+    "specs": {
+      "Price": "₹7,499",
+      "Clean air (CADR)": "270 m³/h (est.) (Eureka Forbes calls 270 m³/h the airflow, not CADR; only Croma's listing calls it CADR)",
+      "Sleep-speed clean air": "Not published",
+      "Air changes in a 12 × 14 ft bedroom": "5.7 an hour",
+      "Brand's coverage claim": "365 sq ft",
+      "Main filter": "True HEPA H13",
+      "Carbon, for gases": "Activated carbon in the same integrated filter; ioniser in the purifier",
+      "Formaldehyde": "No figure published",
+      "Sensor and display": "PM2.5 sensor for Auto mode; colour light, no number",
+      "App and voice": "No app, no remote",
+      "Noise": "No figure from Eureka Forbes; Croma's listing says 64 dB",
+      "Power": "36 W at full speed (est.) (Croma's listing; Eureka Forbes publishes no watts)",
+      "New filter": "₹1,299 · up to 2 years (Eureka Forbes; 1.5 to 2 years in places). ₹1,299 at Eureka Forbes' store (MRP ₹2,119; the same filter fits the 230); Amazon did not list it when checked. Eureka Forbes gives 1.5 to 2 years and no hours; the carbon is in the same filter, so in a north Indian winter expect to replace it every year.",
+      "Filter life used for the cost": "8,760 hours (est.); the carbon layer is in the same filter",
+      "Warranty": "2 years (Eureka Forbes' store; Croma lists 1 year)",
+      "Size and weight": "220 × 220 × 360 mm, 3.3 kg"
+    },
+    "sources": [
+      {
+        "text": "Eureka Forbes, product page (airflow 270 m³/h, 365 sq ft, H13, ioniser, PM2.5 colour light, Auto and Sleep, size, up to 2 years, 2 years, ₹8,999)",
+        "url": "https://www.eurekaforbes.com/dp/GAPDF270KJC000/eureka-forbes-270-surround-360-air-purifier-true-hepa-h13-filter-covers-up-to-365-sq-ft-1-5-2-yr-filter-life-air-quality-display"
+      },
+      {
+        "text": "Eureka Forbes, filter for the 230 and 270 (₹1,299)",
+        "url": "https://www.eurekaforbes.com/dp/GAPMF270KC0050/integrated-filter-for-eureka-forbes-air-purifier-230-and-air-purifier-270"
+      },
+      {
+        "text": "Croma listing (CADR 270, 36 W, 64 dB, 1-year warranty listed)",
+        "url": "https://www.croma.com/eureka-forbes-270-air-purifier-with-surround-360-degree-air-intake-technology-4-stage-air-filtration-white-/p/318648"
+      },
+      {
+        "text": "Amazon listing (₹7,499, 3.3 kg, 3.1 of 5 from 203 ratings)",
+        "url": "https://www.amazon.in/dp/B0FN45MT9C"
+      }
+    ]
+  },
+  {
+    "id": "mijia-6",
+    "name": "Xiaomi Mijia Smart Air Purifier 6",
+    "band": "18k",
+    "pick": true,
+    "price": 17999,
+    "cadr": 443,
+    "cadrSleep": null,
+    "hchoCadr": 218,
+    "dbSleep": 32,
+    "dbSleepKind": "claimed",
+    "wMax": 40,
+    "wMid": 9,
+    "wSleep": 3,
+    "filterPrice": 3499,
+    "filterHours": 4380,
+    "carbonInside": true,
+    "filterNote": "The filter (AFEP8TFM25-GL) carries an RFID tag, so third-party filters probably won't work. List price ₹5,499; ₹3,499 on offer. A used filter measured 239 m³/h against 453 new (BreatheSafeAir).",
+    "estimated": [
+      "filterHours"
+    ],
+    "specs": {
+      "Price": "₹17,999",
+      "Clean air (CADR)": "443 m³/h (453 measured (BreatheSafeAir))",
+      "Sleep-speed clean air": "Not published",
+      "Air changes in a 12 × 14 ft bedroom": "9.3 an hour",
+      "Brand's coverage claim": "312–538 sq ft (Xiaomi: \"up to 940 sq ft\" at 2 air changes)",
+      "Main filter": "High-efficiency electrostatic filter, 99.98% at 0.3 µm (not certified H13)",
+      "Carbon, for gases": "Activated carbon layer; UV-C lamp and ioniser (both can be switched off)",
+      "Formaldehyde": "218 m³/h (claimed) (218 m³/h)",
+      "Sensor and display": "Laser PM1, PM2.5 and PM10, temperature and humidity, on a colour display",
+      "App and voice": "Xiaomi Home app with history, Alexa, Google (2.4 GHz Wi-Fi; no remote)",
+      "Noise": "32 dB sleep and up to 64 dB (claimed); 59 dB at full speed measured (BreatheSafeAir)",
+      "Power": "40 W at full speed (rated; 33 W measured, 9 W at half speed, 3 W on sleep)",
+      "New filter": "₹3,499 · 6 to 12 months. The filter (AFEP8TFM25-GL) carries an RFID tag, so third-party filters probably won't work. List price ₹5,499; ₹3,499 on offer. A used filter measured 239 m³/h against 453 new (BreatheSafeAir).",
+      "Filter life used for the cost": "4,380 hours (est.); the carbon layer is in the same filter",
+      "Warranty": "1 year",
+      "Size and weight": "250 × 250 × 555 mm, 5.2 kg"
+    },
+    "sources": [
+      {
+        "text": "Xiaomi India, specs (CADR 443, formaldehyde 218, 40 W, 32 dB, size)",
+        "url": "https://www.mi.com/in/product/mijia-smart-air-purifier-6/specs/"
+      },
+      {
+        "text": "Xiaomi India, filter (₹3,499, 6–12 months)",
+        "url": "https://www.mi.com/in/product/mijia-smart-air-purifier-6-filter/"
+      },
+      {
+        "text": "BreatheSafeAir test (453 m³/h; 33, 9 and 3 W; 59 dBA; used filter)",
+        "url": "https://breathesafeair.com/mijia-smart-air-purifier-6-review/"
+      },
+      {
+        "text": "Amazon listing (₹17,999)",
+        "url": "https://www.amazon.in/dp/B0HCYVZYGK"
+      }
+    ]
+  },
+  {
+    "id": "philips-ac2220",
+    "name": "Philips AC2220 (PureProtect Quiet 2200)",
+    "band": "18k",
+    "price": 17859,
+    "cadr": 420,
+    "cadrSleep": null,
+    "hchoCadr": null,
+    "dbSleep": 13,
+    "dbSleepKind": "claimed",
+    "wMax": 28,
+    "wMid": 10,
+    "wSleep": 3,
+    "filterPrice": 4900,
+    "filterHours": 13140,
+    "carbonInside": true,
+    "filterNote": "Philips recommends a change every 3 years. The carbon is inside the same filter (FY2200/30), so in a north Indian winter expect to replace it sooner. The filter was out of stock at Philips' store when checked.",
+    "estimated": [
+      "wMid",
+      "wSleep",
+      "filterHours"
+    ],
+    "specs": {
+      "Price": "₹17,859",
+      "Clean air (CADR)": "420 m³/h",
+      "Sleep-speed clean air": "Not published",
+      "Air changes in a 12 × 14 ft bedroom": "8.8 an hour",
+      "Brand's coverage claim": "540 sq ft",
+      "Main filter": "NanoProtect HEPA (electrostatic; grade not stated)",
+      "Carbon, for gases": "Active carbon and pre-filter in the same filter",
+      "Formaldehyde": "No figure published",
+      "Sensor and display": "PM2.5 sensor and display",
+      "App and voice": "Philips Air+ app",
+      "Noise": "13 dB sleep, 45 dB turbo (both claimed; no independent test found)",
+      "Power": "28 W at full speed",
+      "New filter": "₹4,900 · 3 years (Philips' recommendation). Philips recommends a change every 3 years. The carbon is inside the same filter (FY2200/30), so in a north Indian winter expect to replace it sooner. The filter was out of stock at Philips' store when checked.",
+      "Filter life used for the cost": "13,140 hours (est.); the carbon layer is in the same filter",
+      "Warranty": "2 years",
+      "Size and weight": "280 × 280 × 486 mm, 4.1 kg"
+    },
+    "sources": [
+      {
+        "text": "Philips India, product page (CADR 420, 28 W, 13 and 45 dB, size)",
+        "url": "https://www.domesticappliances.philips.co.in/products/pureprotect-quiet-2200-series-smart-air-purifier"
+      },
+      {
+        "text": "Philips India, filter FY2200/30 (₹4,900, 3 years)",
+        "url": "https://www.domesticappliances.philips.co.in/products/fy2200-30-filter-for-ac2220-ac2221"
+      },
+      {
+        "text": "Amazon listing (₹17,859)",
+        "url": "https://www.amazon.in/dp/B0F84553XQ"
+      }
+    ]
+  },
+  {
+    "id": "coway-150",
+    "name": "Coway Airmega 150",
+    "band": "18k",
+    "price": 14999,
+    "cadr": 303,
+    "cadrSleep": null,
+    "hchoCadr": null,
+    "dbSleep": 22,
+    "dbSleepKind": "claimed",
+    "dbSleepMeasured": 40,
+    "wMax": 38,
+    "wMid": 14,
+    "wSleep": 3,
+    "filterPrice": 4995,
+    "filterHours": 8500,
+    "carbonInside": true,
+    "filterNote": "₹4,995 is the carbon and HEPA set on Amazon. The two are separate filters; the HEPA alone is ₹3,299.",
+    "estimated": [
+      "wMid"
+    ],
+    "specs": {
+      "Price": "₹14,999",
+      "Clean air (CADR)": "303 m³/h (no test standard named; the US model's AHAM smoke figure is 260)",
+      "Sleep-speed clean air": "Not published",
+      "Air changes in a 12 × 14 ft bedroom": "6.4 an hour",
+      "Brand's coverage claim": "355 sq ft",
+      "Main filter": "Green True HEPA H13",
+      "Carbon, for gases": "Separate urethane carbon filter; washable pre-filter",
+      "Formaldehyde": "Claimed, no figure",
+      "Sensor and display": "4-colour light only",
+      "App and voice": "No app, no remote",
+      "Noise": "22–49 dB (claimed); 40 dB lowest and 59 dB full speed measured (AirPurifierFirst)",
+      "Power": "38 W at full speed (3 W on the silent speed measured (US unit))",
+      "New filter": "₹4,995 · 8,500 hours (claimed). ₹4,995 is the carbon and HEPA set on Amazon. The two are separate filters; the HEPA alone is ₹3,299.",
+      "Filter life used for the cost": "8,500 hours; the carbon layer is in the same filter",
+      "Warranty": "Up to 7 years on the motor (5 + 2 on registration)",
+      "Size and weight": "340 × 169 × 469 mm, 5.5 kg"
+    },
+    "sources": [
+      {
+        "text": "Coway India, product page (CADR 303, 38 W, 22–49 dB, 8,500 h, size, ₹14,999)",
+        "url": "https://cowayindia.in/coway-airmega-150"
+      },
+      {
+        "text": "AirPurifierFirst test (AHAM figures, 40.1 to 59.2 dBA, watts)",
+        "url": "https://www.airpurifierfirst.com/review/coway-airmega-150/"
+      },
+      {
+        "text": "HouseFresh test",
+        "url": "https://housefresh.com/coway-airmega-150-review/"
+      },
+      {
+        "text": "Amazon, carbon and HEPA set (₹4,995)",
+        "url": "https://www.amazon.in/dp/B08ZDJZ7TH"
+      },
+      {
+        "text": "Amazon listing",
+        "url": "https://www.amazon.in/dp/B08GJ57MKL"
+      }
+    ]
+  },
+  {
+    "id": "xiaomi-4-lite",
+    "name": "Xiaomi Smart Air Purifier 4 Lite",
+    "band": "18k",
+    "price": 10990,
+    "cadr": 360,
+    "cadrSleep": null,
+    "hchoCadr": null,
+    "dbSleep": 33.4,
+    "dbSleepKind": "claimed",
+    "dbSleepMeasured": 40,
+    "wMax": 33,
+    "wMid": 9,
+    "wSleep": 3,
+    "filterPrice": 2999,
+    "filterHours": 4380,
+    "carbonInside": true,
+    "filterNote": "Xiaomi says 6 to 12 months. HEPA and carbon are one cartridge (M17-FLP-GL).",
+    "estimated": [
+      "filterHours"
+    ],
+    "specs": {
+      "Price": "₹10,990",
+      "Clean air (CADR)": "360 m³/h (350 measured (BreatheSafeAir))",
+      "Sleep-speed clean air": "Not published",
+      "Air changes in a 12 × 14 ft bedroom": "7.6 an hour",
+      "Brand's coverage claim": "269–463 sq ft",
+      "Main filter": "High-efficiency filter (grade not stated)",
+      "Carbon, for gases": "Activated carbon layer in the same cartridge",
+      "Formaldehyde": "No figure published",
+      "Sensor and display": "Laser PM2.5 sensor with the number on screen",
+      "App and voice": "Xiaomi Home app, Alexa, Google",
+      "Noise": "33.4 dB night mode (claimed); 40 dB sleep and 62 dB full speed measured (AirPurifierFirst)",
+      "Power": "33 W at full speed (32–37 W measured; 9 W on medium, 3 W on sleep)",
+      "New filter": "₹2,999 · 6 to 12 months. Xiaomi says 6 to 12 months. HEPA and carbon are one cartridge (M17-FLP-GL).",
+      "Filter life used for the cost": "4,380 hours (est.); the carbon layer is in the same filter",
+      "Warranty": "1 year",
+      "Size and weight": "240 × 240 × 520 mm, 4.8 kg"
+    },
+    "sources": [
+      {
+        "text": "Xiaomi India, product page (CADR 360, 33 W, 33.4 dB, size)",
+        "url": "https://www.mi.com/in/product/xiaomi-smart-air-purifier-4-lite/"
+      },
+      {
+        "text": "Xiaomi India, filter (₹2,999, 6–12 months)",
+        "url": "https://www.mi.com/in/product/xiaomi-smart-air-purifier-4-lite-filter/"
+      },
+      {
+        "text": "BreatheSafeAir test (350 m³/h; 3, 9 and 32 W)",
+        "url": "https://breathesafeair.com/xiaomi-smart-air-purifier-4-lite-review/"
+      },
+      {
+        "text": "AirPurifierFirst test (40.1 and 61.6 dBA)",
+        "url": "https://www.airpurifierfirst.com/review/xiaomi-4-lite/"
+      },
+      {
+        "text": "Amazon listing (₹10,990)",
+        "url": "https://www.amazon.in/dp/B0C1P65Y4H"
+      }
+    ]
+  },
+  {
+    "id": "honeywell-v2",
+    "name": "Honeywell Air Touch V2",
+    "band": "18k",
+    "price": 9149,
+    "cadr": 250,
+    "cadrSleep": null,
+    "hchoCadr": 22.3,
+    "dbSleep": 32.5,
+    "dbSleepKind": "claimed",
+    "wMax": 55,
+    "wMid": 18,
+    "wSleep": 5,
+    "filterPrice": 2800,
+    "filterHours": 3000,
+    "carbonInside": true,
+    "filterNote": "Honeywell's site shows no price for the filter and Amazon listed it as unavailable when checked, so ₹2,800 is an estimate. Check that you can buy the filter before you buy this purifier.",
+    "estimated": [
+      "wMid",
+      "wSleep",
+      "filterPrice",
+      "app",
+      "warranty"
+    ],
+    "specs": {
+      "Price": "₹9,149",
+      "Clean air (CADR)": "250 m³/h",
+      "Sleep-speed clean air": "Not published",
+      "Air changes in a 12 × 14 ft bedroom": "5.3 an hour",
+      "Brand's coverage claim": "388 sq ft",
+      "Main filter": "H13 HEPA, in a compound filter",
+      "Carbon, for gases": "Activated carbon in the same compound filter",
+      "Formaldehyde": "22.3 m³/h (claimed) (22.3 m³/h)",
+      "Sensor and display": "Air-quality colour indicator",
+      "App and voice": "Remote; no confirmed app (est.)",
+      "Noise": "32.5 dB low, 47.5 dB high (claimed)",
+      "Power": "55 W at full speed (in the manual; the product page says 47 W)",
+      "New filter": "₹2,800 (est.) · 3,000 hours or 1 year on the filter's page; 9,000 hours in the manual. Honeywell's site shows no price for the filter and Amazon listed it as unavailable when checked, so ₹2,800 is an estimate. Check that you can buy the filter before you buy this purifier.",
+      "Filter life used for the cost": "3,000 hours; the carbon layer is in the same filter",
+      "Warranty": "1–2 years (check the seller) (est.)",
+      "Size and weight": "310 × 153 × 470 mm, 3.8 kg"
+    },
+    "sources": [
+      {
+        "text": "Honeywell, product page and manual (CADR 250, formaldehyde 22.3, 55 W, 32.5 and 47.5 dB, size)",
+        "url": "https://honeywellconnection.com/products/air-touch-v2"
+      },
+      {
+        "text": "Honeywell, compound filter (3,000 hours or 1 year)",
+        "url": "https://honeywellconnection.com/products/air-touch-v2-3-in-1-compound-filter"
+      },
+      {
+        "text": "Amazon listing (₹9,149)",
+        "url": "https://www.amazon.in/dp/B09C64QJMS"
+      }
+    ]
+  },
+  {
+    "id": "qubo-q600",
+    "name": "Qubo Q600",
+    "band": "18k",
+    "price": 14990,
+    "cadr": 450,
+    "cadrSleep": null,
+    "hchoCadr": null,
+    "dbSleep": 38.6,
+    "dbSleepKind": "measured",
+    "wMax": 45,
+    "wMid": 15,
+    "wSleep": 4,
+    "filterPrice": 3390,
+    "filterHours": 9000,
+    "carbonInside": true,
+    "filterNote": "₹3,390 on Qubo's store (HPH04, list ₹4,890); not found on Amazon when checked. HEPA and carbon are one filter.",
+    "estimated": [
+      "wMid",
+      "wSleep"
+    ],
+    "specs": {
+      "Price": "₹14,990",
+      "Clean air (CADR)": "450 m³/h (no test standard named; no independent CADR test found)",
+      "Sleep-speed clean air": "Not published",
+      "Air changes in a 12 × 14 ft bedroom": "9.5 an hour",
+      "Brand's coverage claim": "325–560 sq ft (Qubo: 600 sq ft)",
+      "Main filter": "True HEPA H13 (stated)",
+      "Carbon, for gases": "Activated carbon layer in the same 5-in-1 filter; washable outer pre-filter",
+      "Formaldehyde": "No figure published",
+      "Sensor and display": "PM2.5 sensor with the number on the purifier's screen and in the app",
+      "App and voice": "Qubo app with schedules, Alexa, Google; no remote",
+      "Noise": "55 dB at full speed (claimed); 38.6 dB lowest and 61.8 dB highest measured at 1 ft (MySmartPrice)",
+      "Power": "45 W at full speed",
+      "New filter": "₹3,390 · up to 9,000 hours, depending on fan speed (Qubo). ₹3,390 on Qubo's store (HPH04, list ₹4,890); not found on Amazon when checked. HEPA and carbon are one filter.",
+      "Filter life used for the cost": "9,000 hours; the carbon layer is in the same filter",
+      "Warranty": "1 year",
+      "Size and weight": "259 × 264 × 523 mm, 5.2 kg"
+    },
+    "sources": [
+      {
+        "text": "Qubo, product page (CADR 450, 45 W, 55 dB, 9,000 hours, size, 5.2 kg, 1 year, ₹14,990)",
+        "url": "https://www.quboworld.com/products/q600-smart-air-purifier"
+      },
+      {
+        "text": "Qubo, filter HPH04 (₹3,390)",
+        "url": "https://www.quboworld.com/products/q600-filter-hph04"
+      },
+      {
+        "text": "Qubo, air purifier range (5 layers, washable outer pre-filter)",
+        "url": "https://www.quboworld.com/collections/smart-air-purifiers"
+      },
+      {
+        "text": "MySmartPrice test (38.6 and 61.8 dB at 1 ft; no remote)",
+        "url": "https://www.mysmartprice.com/gear/air-purifiers/air-purifiers-reviews/qubo-smart-air-purifier-q600-review/"
+      },
+      {
+        "text": "Amazon listing (H13, PM2.5 number on the purifier; ₹14,990 from one seller)",
+        "url": "https://www.amazon.in/dp/B0DM1XHXSR"
+      }
+    ]
+  },
+  {
+    "id": "honeywell-v5",
+    "name": "Honeywell Air Touch V5",
+    "band": "18k",
+    "price": 11499,
+    "cadr": 380,
+    "cadrSleep": null,
+    "hchoCadr": 58,
+    "dbSleep": 22,
+    "dbSleepKind": "claimed",
+    "dbSleepMeasured": 30.6,
+    "wMax": 35,
+    "wMid": 12,
+    "wSleep": 4,
+    "filterPrice": 2999,
+    "filterHours": 4380,
+    "carbonInside": true,
+    "filterNote": "Honeywell says up to 9,000 hours or 1 year. ₹2,999 on Amazon from a third-party seller; Honeywell's store lists ₹2,579 but was sold out.",
+    "estimated": [
+      "wMid",
+      "wSleep"
+    ],
+    "specs": {
+      "Price": "₹11,499",
+      "Clean air (CADR)": "380 m³/h (no test standard named; no independent CADR test found)",
+      "Sleep-speed clean air": "Not published",
+      "Air changes in a 12 × 14 ft bedroom": "8.0 an hour",
+      "Brand's coverage claim": "275–470 sq ft (Honeywell: 589 sq ft)",
+      "Main filter": "H13 HEPA, in a compound filter",
+      "Carbon, for gases": "Granular activated carbon on the other side of the same filter",
+      "Formaldehyde": "58 m³/h (claimed, manual) (58 m³/h)",
+      "Sensor and display": "PM2.5 sensor; three-digit display and a red, yellow or green light",
+      "App and voice": "Honeywell Air Touch app (Wi-Fi), Alexa; no remote",
+      "Noise": "22 dB low, 51 dB high (claimed, manual); 30.6 dB lowest and 55.5 dB highest measured at 1 ft (MySmartPrice)",
+      "Power": "35 W at full speed (rated, in the manual)",
+      "New filter": "₹2,999 · up to 9,000 hours or 1 year. Honeywell says up to 9,000 hours or 1 year. ₹2,999 on Amazon from a third-party seller; Honeywell's store lists ₹2,579 but was sold out.",
+      "Filter life used for the cost": "4,380 hours; the carbon layer is in the same filter",
+      "Warranty": "2 years",
+      "Size and weight": "310 × 160 × 400 mm, 3.5 kg"
+    },
+    "sources": [
+      {
+        "text": "Honeywell, product page (CADR 380, 22 dB, H13, app, 9,000 hours or 1 year, 2 years)",
+        "url": "https://honeywellconnection.com/products/air-touch-v5"
+      },
+      {
+        "text": "Honeywell, user manual (35 W, 22 and 51 dB, formaldehyde 58, size, 3.5 kg)",
+        "url": "https://drive.google.com/file/d/1AygKbwdD-y2Zzq0On4zESsFtH6s73skR/view"
+      },
+      {
+        "text": "Honeywell, filters (V5 filter ₹2,579, sold out)",
+        "url": "https://honeywellconnection.com/collections/air-purifier-filters"
+      },
+      {
+        "text": "Amazon, V5 filter (₹2,999)",
+        "url": "https://www.amazon.in/dp/B0DMF8CHCC"
+      },
+      {
+        "text": "MySmartPrice test (30.6 and 55.5 dB at 1 ft; no remote)",
+        "url": "https://www.mysmartprice.com/gear/air-purifiers/air-purifiers-reviews/honeywell-air-touch-v5-review/"
+      },
+      {
+        "text": "Amazon listing (₹11,499)",
+        "url": "https://www.amazon.in/dp/B0DF7B9H74"
+      }
+    ]
+  },
+  {
+    "id": "blueair-311i-max",
+    "name": "Blueair Blue Pure 311i Max",
+    "band": "18k",
+    "price": 14890,
+    "cadr": 481,
+    "cadrSleep": null,
+    "hchoCadr": null,
+    "dbSleep": 23,
+    "dbSleepKind": "claimed",
+    "dbSleepMeasured": 34.9,
+    "wMax": 32,
+    "wMid": 13,
+    "wSleep": 3,
+    "filterPrice": 5300,
+    "filterHours": 3240,
+    "carbonInside": true,
+    "filterNote": "₹5,300 on Amazon (genuine, same seller); the listing doesn't say it has carbon, but Blueair's 311i Max filter is particle and carbon in one. HouseFresh replaced it every 6 months.",
+    "estimated": [],
+    "specs": {
+      "Price": "₹14,890",
+      "Clean air (CADR)": "481 m³/h (AHAM smoke 283 cfm; 374 measured (HouseFresh))",
+      "Sleep-speed clean air": "Not published",
+      "Air changes in a 12 × 14 ft bedroom": "10.1 an hour",
+      "Brand's coverage claim": "270–465 sq ft on the measured CADR (Blueair: 439 sq ft at 4.8 air changes)",
+      "Main filter": "HEPASilent: charged particle filter with ionisation, 99.97% at 0.1 µm (no HEPA grade)",
+      "Carbon, for gases": "Carbon-coated fabric in the same filter (not pellets); washable fabric pre-filter",
+      "Formaldehyde": "No figure published",
+      "Sensor and display": "PM2.5 sensor for Auto; colour light on the purifier, air quality in the app",
+      "App and voice": "Blueair app with schedules and filter tracking, Alexa",
+      "Noise": "23 dB low, 50 dB high (claimed); 34.9 dB sleep and 57.7 dB top speed measured at 3 ft (HouseFresh); 40.2 and 59.5 dB (AirPurifierFirst)",
+      "Power": "32 W at full speed (rated; 29 W measured, 13 W on speed 2, 3 W on sleep)",
+      "New filter": "₹5,300 · up to 9 months (Blueair; it tracks use and pollution). ₹5,300 on Amazon (genuine, same seller); the listing doesn't say it has carbon, but Blueair's 311i Max filter is particle and carbon in one. HouseFresh replaced it every 6 months.",
+      "Filter life used for the cost": "3,240 hours; the carbon layer is in the same filter",
+      "Warranty": "1 year (Amazon listing)",
+      "Size and weight": "318 × 318 × 483 mm, 3.5 kg"
+    },
+    "sources": [
+      {
+        "text": "Blueair (US page, same model), specs (CADR 283 cfm smoke, 32 W, 23–50 dB, size, 7.8 lb, up to 9 months)",
+        "url": "https://www.blueair.com/products/blue-pure-311i-max"
+      },
+      {
+        "text": "HouseFresh test (220 cfm PM1; 34.9 and 57.7 dBA; 2.8, 13.4 and 29.2 W; ioniser)",
+        "url": "https://housefresh.com/blueair-311i-max-review/"
+      },
+      {
+        "text": "AirPurifierFirst test (40.2 and 59.5 dBA; 3.3 and 27.6 W)",
+        "url": "https://www.airpurifierfirst.com/review/blueair-311i-max/"
+      },
+      {
+        "text": "Amazon, filter (₹5,300)",
+        "url": "https://www.amazon.in/dp/B08KPJ6PM9"
+      },
+      {
+        "text": "Amazon listing (₹14,890, 1 year, zero-ozone certified)",
+        "url": "https://www.amazon.in/dp/B0BN2LZ9JH"
+      }
+    ]
+  },
+  {
+    "id": "philips-ac0920",
+    "name": "Philips AC0920 (Series 900)",
+    "band": "8k",
+    "price": 9499,
+    "cadr": 250,
+    "cadrSleep": null,
+    "hchoCadr": null,
+    "dbSleep": 20.5,
+    "dbSleepKind": "claimed",
+    "wMax": 21,
+    "wMid": 7,
+    "wSleep": 6.5,
+    "filterPrice": 1950,
+    "filterHours": 9000,
+    "carbonInside": false,
+    "filterNote": "FY0900/30, ₹1,950 on Amazon (MRP ₹2,495). Philips says up to 1 year; the Amazon listing says 9,000 hours.",
+    "estimated": [
+      "wMid",
+      "wSleep"
+    ],
+    "specs": {
+      "Price": "₹9,499",
+      "Clean air (CADR)": "250 m³/h (HouseFresh measured about the same, 147 cfm, on the 900 Series model with carbon, which has the same body)",
+      "Sleep-speed clean air": "Not published",
+      "Air changes in a 12 × 14 ft bedroom": "5.3 an hour",
+      "Brand's coverage claim": "320 sq ft (700 sq ft by the NRCC method)",
+      "Main filter": "NanoProtect HEPA (grade not stated), with the pre-filter in the same filter",
+      "Carbon, for gases": "None",
+      "Formaldehyde": "No figure published",
+      "Sensor and display": "PM2.5 sensor with a number and a colour light",
+      "App and voice": "No app, no remote",
+      "Noise": "20.5 dB sleep, 49.5 dB full speed (both claimed). HouseFresh measured 34.7 dB on sleep and 54.5 dB at full speed on the 900 Series model with carbon",
+      "Power": "21 W at full speed (HouseFresh measured 6.9 W on medium and 6.5 W on sleep on the model with carbon)",
+      "New filter": "₹1,950 · up to 1 year (Philips); 9,000 hours (Amazon listing). FY0900/30, ₹1,950 on Amazon (MRP ₹2,495).",
+      "Filter life used for the cost": "9,000 hours",
+      "Warranty": "2 years",
+      "Size and weight": "240 × 238 × 364 mm, 2.5 kg"
+    },
+    "sources": [
+      {
+        "text": "Philips India, product page (CADR 250, 20.5 and 49.5 dB, 21 W, 320 sq ft, 2 years, ₹9,499)",
+        "url": "https://www.domesticappliances.philips.co.in/products/philips-smart-air-purifier-with-real-time-aqi-display-ac0920-60"
+      },
+      {
+        "text": "Amazon, filter FY0900/30 (₹1,950, up to 1 year)",
+        "url": "https://www.amazon.in/dp/B0F63C5QPP"
+      },
+      {
+        "text": "HouseFresh test of the 900 Series model with carbon (147 cfm, 34.7 to 54.5 dBA, 6.5 to 19.8 W)",
+        "url": "https://housefresh.com/philips-900-series-review/"
+      },
+      {
+        "text": "Amazon listing (₹9,499, 9,000 hours filter life, 2.5 kg)",
+        "url": "https://www.amazon.in/dp/B0DB83LFM3"
+      }
+    ]
+  },
+  {
+    "id": "eureka-forbes-355",
+    "name": "Eureka Forbes Air Purifier 355 (Surround 360°)",
+    "band": "18k",
+    "price": 10999,
+    "cadr": 355,
+    "cadrSleep": null,
+    "hchoCadr": null,
+    "dbSleep": null,
+    "dbSleepKind": "claimed",
+    "wMax": 36,
+    "wMid": 15,
+    "wSleep": 5,
+    "filterPrice": 2499,
+    "filterHours": 4380,
+    "carbonInside": true,
+    "filterNote": "₹2,499 at Eureka Forbes' store (MRP ₹5,025); Amazon listed the filter as unavailable when checked. Amazon's filter listing says 6 to 12 months, depending on pollution and use, and Eureka Forbes gives no hours, so we count a year at 12 hours a day. The carbon is in the same filter.",
+    "estimated": [
+      "wMax",
+      "wMid",
+      "wSleep",
+      "filterHours"
+    ],
+    "specs": {
+      "Price": "₹10,999",
+      "Clean air (CADR)": "355 m³/h (Eureka Forbes says it meets AHAM standards; no independent test found)",
+      "Sleep-speed clean air": "Not published",
+      "Air changes in a 12 × 14 ft bedroom": "7.5 an hour",
+      "Brand's coverage claim": "480 sq ft",
+      "Main filter": "True HEPA H13",
+      "Carbon, for gases": "Activated carbon in the same integrated filter; plasma stage in the purifier",
+      "Formaldehyde": "No figure published",
+      "Sensor and display": "PM2.5 sensor with a number and a colour light; a light sensor for Auto mode",
+      "App and voice": "No app (the 355 Smart has one)",
+      "Noise": "No figure from Eureka Forbes",
+      "Power": "36 W at full speed (est.) (Eureka Forbes publishes no watts; we use the 270's figures)",
+      "New filter": "₹2,499 · 6 to 12 months (Amazon's filter listing). ₹2,499 at Eureka Forbes' store (MRP ₹5,025); Amazon listed it as unavailable when checked.",
+      "Filter life used for the cost": "4,380 hours (est.); the carbon layer is in the same filter",
+      "Warranty": "2 years (Eureka Forbes; Amazon's details say 1 year)",
+      "Size and weight": "243 × 243 × 535 mm, 5.4 kg"
+    },
+    "sources": [
+      {
+        "text": "Eureka Forbes, product page (CADR 355, AHAM, 480 sq ft, H13 and carbon, PM2.5 display, 2 years, ₹10,999)",
+        "url": "https://www.eurekaforbes.com/dp/GAPDF400Z10000"
+      },
+      {
+        "text": "Eureka Forbes, filter for the 355 (₹2,499)",
+        "url": "https://www.eurekaforbes.com/dp/GAPMF400Z10749/integrated-filter-for-eureka-forbes-air-purifier-355-and-air-purifier-355-smart"
+      },
+      {
+        "text": "Amazon, filter listing (6 to 12 months; unavailable)",
+        "url": "https://www.amazon.in/dp/B0FY6T6B5W"
+      },
+      {
+        "text": "Amazon listing (₹10,999, 5.42 kg)",
+        "url": "https://www.amazon.in/dp/B0CMJ6T9JB"
+      }
+    ]
+  }
+]
